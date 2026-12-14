@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-bg: #0d0e0c;
+  --color-surface: #191a17;
+  --color-surface-2: #22231f;
+  --color-surface-3: #2b2c27;
+  --color-line: #2a2b27;
+  --color-lime: #c5f82a;
+  --color-lime-dim: #9fcc1c;
+  --color-muted: #a3a59c;
+  --color-faint: #6f7169;
+  --color-protein: #5b8def;
+  --color-carb: #f0a63a;
+  --color-fat: #3fbf8f;
+  --font-sans: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: var(--color-bg);
+  color: #f2f3ee;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-lime);
+  color: #0d0e0c;
+}
+
+/* Sayı oklarını gizle */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+/* İnce kaydırma çubuğu */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #33352f transparent;
+}
+
+.recharts-wrapper *:focus {
+  outline: none;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-fade-in {
+  animation: fade-in 0.2s ease-out;
+}
+
+/* Hareketi azalt tercihi */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in {
+    animation: none;
+  }
+}
