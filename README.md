@@ -22,10 +22,6 @@ Farklı deneyim seviyelerindeki kullanıcılar birbirlerinin gelişim süreçler
 
 ![Yolculuğum](screenshots/yolculugum.png)
 
-### Mobil Görünüm
-
-<img src="screenshots/mobil.png" alt="Mobil görünüm" width="300" />
-
 ## Özellikler
 
 - **Keşfet:** Deneyim, antrenman ve beslenme paylaşımları; filtreleme, arama, beğeni, yorum ve kaydetme
