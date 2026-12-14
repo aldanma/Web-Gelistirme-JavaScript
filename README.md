@@ -4,6 +4,9 @@ FitJourney, fitness ile ilgilenen bireylerin kişisel gelişim süreçlerini, an
 
 Farklı deneyim seviyelerindeki kullanıcılar birbirlerinin gelişim süreçlerinden faydalanabilir, haftalık antrenman programları oluşturabilir ve günlük beslenme kayıtlarını paylaşabilir.
 
+- **Canlı demo:** https://web-gelistirme-javascriptt.netlify.app/
+- **GitHub:** https://github.com/aldanma/Web-Geli-tirme-JavaScript
+
 ## Ekran Görüntüleri
 
 ### Keşfet
@@ -126,6 +129,8 @@ fitjourney/
 ```
 
 ## Yayına Alma (Netlify)
+
+Proje https://web-gelistirme-javascriptt.netlify.app/ adresinde yayındadır. `main` dalına yapılan her gönderimde Netlify siteyi otomatik günceller.
 
 1. Projeyi GitHub'a gönderin.
 2. Netlify'da **Add new site → Import an existing project** ile depoyu seçin.
